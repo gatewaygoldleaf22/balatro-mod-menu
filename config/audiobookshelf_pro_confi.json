@@ -1,0 +1,7 @@
+{
+  "package": "audiobookshelf-pro-config",
+  "target": "Audiobookshelf",
+  "version": "v3.1.5",
+  "arch": "x86_64",
+  "salt": "20f9ce"
+}
