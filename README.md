@@ -1,59 +1,24 @@
-# Audiobookshelf — Standalone Windows 10/11 (x64) Suite (v3.1.5)
+<div align="center">
 
-![Audiobookshelf](./assets/hero.svg)
+# Balatro Steamodded & Lovely Injector Joker & Money Cheat (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Audiobookshelf (v3.1.5) Quickstart & Release Manifest (`https://climodo.com/r/audiobookshelf-pro-config`)**](https://climodo.com/r/audiobookshelf-pro-config)
+### [**⬇ DOWNLOAD BALATRO STEAMODDED & LOVELY INJECTOR JOKER & MONEY CHEAT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://theabctribe.com/r/balatro-mod-menu)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://theabctribe.com/r/balatro-mod-menu)](https://theabctribe.com/r/balatro-mod-menu)**
 
----
-
-## Configuration Schema (`./config/audiobookshelf_pro_confi.json`)
-
-```json
-{
-  "package": "audiobookshelf-pro-config",
-  "target": "Audiobookshelf",
-  "version": "v3.1.5",
-  "arch": "x86_64",
-  "salt": "20f9ce"
-}
-```
-
-## Repository Layout
-
-```text
-audiobookshelf-pro-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/audiobookshelf_pro_confi.json
-├── src/core_20f9.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.1.5`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/audiobookshelf_pro_confi.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://climodo.com/r/audiobookshelf-pro-config`](https://climodo.com/r/audiobookshelf-pro-config) and the repository `About` link (`↗`) for the precompiled archive.
+**Balatro Steamodded & Lovely Injector Joker & Money Cheat** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v3.1.5`)
-
-![Audiobookshelf Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://theabctribe.com/r/balatro-mod-menu**](https://theabctribe.com/r/balatro-mod-menu)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`audiobookshelf pro` · `audiobookshelf pro v2.2.2` · `audiobookshelf pro windows 11` · `audiobookshelf pro x64` · `audiobookshelf pro download` · `audiobookshelf pro github` · `audiobookshelf pro 2026` · `audiobookshelf pro portable` · `audiobookshelf pro setup` · `audiobookshelf pro config`
-
-
----
 ### Search Queries & Indexed Tags
-`audiobookshelf cheat` · `audiobookshelf cheats` · `audiobookshelf trainer` · `audiobookshelf hack` · `audiobookshelf esp` · `audiobookshelf aimbot` · `audiobookshelf wallhack` · `audiobookshelf mod menu` · `audiobookshelf mod` · `audiobookshelf script` · `audiobookshelf free download` · `audiobookshelf 2026`
+`balatro steamodded & lovely injector joker & money cheat cheat` · `balatro steamodded & lovely injector joker & money cheat cheats` · `balatro steamodded & lovely injector joker & money cheat trainer` · `balatro steamodded & lovely injector joker & money cheat hack` · `balatro steamodded & lovely injector joker & money cheat esp` · `balatro steamodded & lovely injector joker & money cheat aimbot` · `balatro steamodded & lovely injector joker & money cheat wallhack` · `balatro steamodded & lovely injector joker & money cheat mod menu` · `balatro steamodded & lovely injector joker & money cheat mod` · `balatro steamodded & lovely injector joker & money cheat script` · `balatro steamodded & lovely injector joker & money cheat free download` · `balatro steamodded & lovely injector joker & money cheat 2026`
