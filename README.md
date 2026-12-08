@@ -2,7 +2,7 @@
 
 ![Audiobookshelf](./assets/hero.svg)
 
-### [**📘 Audiobookshelf (v3.1.5) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Audiobookshelf (v3.1.5) Quickstart & Release Manifest (`https://climodo.com/r/audiobookshelf-pro-config`)**](https://climodo.com/r/audiobookshelf-pro-config)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -39,7 +39,7 @@ audiobookshelf-pro-config/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/audiobookshelf_pro_confi.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://climodo.com/r/audiobookshelf-pro-config`](https://climodo.com/r/audiobookshelf-pro-config) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ audiobookshelf-pro-config/
 ## Category Tags & Keywords
 
 `audiobookshelf pro` · `audiobookshelf pro v2.2.2` · `audiobookshelf pro windows 11` · `audiobookshelf pro x64` · `audiobookshelf pro download` · `audiobookshelf pro github` · `audiobookshelf pro 2026` · `audiobookshelf pro portable` · `audiobookshelf pro setup` · `audiobookshelf pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`audiobookshelf cheat` · `audiobookshelf cheats` · `audiobookshelf trainer` · `audiobookshelf hack` · `audiobookshelf esp` · `audiobookshelf aimbot` · `audiobookshelf wallhack` · `audiobookshelf mod menu` · `audiobookshelf mod` · `audiobookshelf script` · `audiobookshelf free download` · `audiobookshelf 2026`
